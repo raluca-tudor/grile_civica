@@ -1,4 +1,4 @@
-const CACHE = "grile-civica-v1";
+const CACHE = "grile-civica-v2";
 const FILES = [
   "./", "./index.html", "./manifest.json",
   "./date/lectia1.js",
